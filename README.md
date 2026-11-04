@@ -368,6 +368,7 @@ python cards_scraper.py --only-hashes
 ```
 
 This skips the network fetch and the image download/optimization pass and reuses the existing `public/cards/*.webp`. About 30 seconds for ~950 cards.
+Use `npm run build` to rebuild the web app with the new hashes.
 
 ### When you actually do need to retrain YOLO
 
